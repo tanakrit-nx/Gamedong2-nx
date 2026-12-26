@@ -16,7 +16,7 @@ workflows:
         ALLOW_OTHER_METAL: "1"
         BADGE_MAX_WIDTH: "600"
         BADGE_MAX_HEIGHT: "220"
-        BUILD_LIMIT_MIN: "95"
+        BUILD_LIMIT_MIN: "75"
       groups:
         - nxnative_secrets
     scripts:
