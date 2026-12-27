@@ -1,6 +1,6 @@
 workflows:
-  nxnative-MH Rise-ipa:
-    name: NxNative - MH Rise IPA Builder
+  nxnative-YoKai Watch-ipa:
+    name: NxNative - YoKai Watch IPA Builder
     max_build_duration: 120
     cache:
       cache_paths:
@@ -9,9 +9,9 @@ workflows:
     environment:
       vars:
         DEVICE_PRESET: "A16 / M2 or older (BC fallback - nxnative-nobc)"
-        GAME_NAME: "MH Rise ByGD"
+        GAME_NAME: "YoKai Watch ByGD"
         PROFILE_ID: "auto"
-        MOD_TITLE_ID: "0100B04011742000"
+        MOD_TITLE_ID: "010086C00AF7C000"
         PERF_PRESET: "Balanced (Handheld 0.85x - Recommended for 6GB-8GB RAM)"
         ALLOW_OTHER_METAL: "1"
         BADGE_MAX_WIDTH: "600"
